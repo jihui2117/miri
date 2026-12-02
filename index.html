@@ -10,7 +10,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon-192.png">
-  <title>미리 가계부 — 소비 계획 노트</title>
+  <title>미리 가계부 — 코지한 소비 계획 노트</title>
   <style>
     @font-face {
       font-family: 'OngleipParkDahyeon';
@@ -1665,7 +1665,7 @@
         <div class="paper-card">
           <div class="search-wrap">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-            <input type="text" class="search-input" id="searchInput" placeholder="항목명, 메모, 태그 검색...">
+            <input type="search" class="search-input" id="searchInput" name="miri_item_search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="항목명, 메모, 태그 검색...">
             <button type="button" class="search-clear" id="searchClearBtn" aria-label="검색어 지우기">×</button>
           </div>
 
@@ -1899,11 +1899,11 @@
           <p class="desc">구글 시트에 Apps Script 코드를 배포한 뒤 생성된 웹 앱 URL을 넣으면 폰과 PC 데이터가 자동으로 맞춰져요.</p>
           <div class="form-group" style="margin-bottom:8px;">
             <label class="form-label" for="syncUrlInput">Apps Script 웹 앱 URL</label>
-            <input type="url" class="form-input" id="syncUrlInput" placeholder="https://script.google.com/macros/s/.../exec">
+            <input type="url" class="form-input" id="syncUrlInput" name="miri_sheet_endpoint" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec">
           </div>
           <div class="form-group" style="margin-bottom:6px;">
             <label class="form-label" for="syncKeyInput">나만의 비밀키 (선택)</label>
-            <input type="password" class="form-input" id="syncKeyInput" placeholder="Code.gs에 적은 SECRET_KEY와 동일하게 입력">
+            <input type="text" class="form-input" id="syncKeyInput" name="miri_sheet_token" autocomplete="off" style="-webkit-text-security: disc;" placeholder="Code.gs에 적은 SECRET_KEY와 동일하게 입력">
           </div>
           <label class="check-row">
             <input type="checkbox" id="syncAutoCheck">
