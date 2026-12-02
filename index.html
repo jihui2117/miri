@@ -11,10 +11,13 @@
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon-192.png">
   <title>미리 가계부 — 코지한 소비 계획 노트</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
+    @font-face {
+      font-family: 'OngleipParkDahyeon';
+      src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2') format('woff2');
+      font-weight: normal;
+      font-display: swap;
+    }
     :root {
       --bg-desk: #F3EDE3;
       --bg-paper: #FAF7F2;
@@ -25,8 +28,8 @@
       --ink-muted: #9A9086;
       --line-soft: #E6DDD1;
       --line-dashed: #DDD2C3;
-      --sage: #63846F;
-      --sage-soft: #E7F0EA;
+      --sage: #8C6A4A;
+      --sage-soft: #EFE3D0;
       --terracotta: #C26E54;
       --terracotta-soft: #F9EAE5;
       --mustard: #C49343;
@@ -47,19 +50,23 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    html {
+      font-size: 17px;
+    }
+
     html, body {
       margin: 0;
       padding: 0;
       background-color: var(--bg-paper);
       color: var(--ink-main);
-      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
-      line-height: 1.5;
+      font-family: 'OngleipParkDahyeon', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      line-height: 1.55;
       min-height: 100vh;
       overflow-x: hidden;
     }
 
     .serif {
-      font-family: 'Noto Serif KR', Georgia, serif;
+      font-family: 'OngleipParkDahyeon', Georgia, serif;
     }
 
     .num {
@@ -125,7 +132,7 @@
       color: var(--sage);
       font-size: 0.74rem;
       font-weight: 600;
-      border: 1px solid rgba(99, 132, 111, 0.22);
+      border: 1px solid rgba(140, 106, 74, 0.28);
       cursor: pointer;
     }
 
@@ -438,7 +445,7 @@
       padding: 11px 13px;
       border-radius: var(--radius-md);
       background: var(--sage-soft);
-      border: 1px solid rgba(99, 132, 111, 0.25);
+      border: 1px solid rgba(140, 106, 74, 0.28);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -471,7 +478,7 @@
       font-size: 0.74rem;
       padding: 5px 9px;
       border-radius: 8px;
-      border: 1px solid rgba(99, 132, 111, 0.3);
+      border: 1px solid rgba(140, 106, 74, 0.34);
       background: var(--bg-card);
       color: var(--sage);
       cursor: pointer;
@@ -949,7 +956,7 @@
     }
 
     .tag-c0 { background: #EFE8DC; color: #6B5B45; }
-    .tag-c1 { background: #E7F0EA; color: #4A6D57; }
+    .tag-c1 { background: #F0E3CE; color: #75553A; }
     .tag-c2 { background: #F8EAE5; color: #9C533D; }
     .tag-c3 { background: #F7EFE0; color: #8F682B; }
     .tag-c4 { background: #E9EFF4; color: #4D6275; }
